@@ -20,6 +20,22 @@
 #planetPanel #return { position: sticky; bottom: 0; z-index: 2; flex-shrink: 0; }
 #lunarSecret .lunar-card { max-height: 85vh; max-height: 85dvh; overflow-y: auto; overscroll-behavior: contain; }
 #final:not([hidden]) { overflow-y: auto; max-height: 100vh; max-height: 100dvh; }
+
+#worldSubtext.silver-note, #lunarSecret .silver-note { color: #dedee8 !important; }
+#worldSubtext:not(.silver-note) { color: #e5c17d; }
+#cover-title { white-space: normal !important; max-width: 100%; overflow-wrap: normal; text-wrap: balance; }
+@media (max-width: 700px) {
+ #cover:not(.hidden) { box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; height: 100dvh; max-height: 100dvh; padding: max(82px, env(safe-area-inset-top)) 18px max(28px, env(safe-area-inset-bottom)); gap: 18px; overflow-y: auto; overflow-x: hidden; }
+ #cover:not(.hidden) > * { flex-shrink: 0; min-width: 0; max-width: 100%; }
+ #cover #cover-title { font-size: clamp(32px, 8.5vw, 58px) !important; line-height: 1.15 !important; letter-spacing: .035em !important; width: 100%; margin: 0; text-align: center; }
+ #cover .birthday-reading, #lunarSecret .birthday-reading { max-height: none !important; overflow: visible !important; width: 100%; box-sizing: border-box; }
+ #cover .birthday-reading { font-size: clamp(16px, 4.4vw, 20px); }
+ #cover #explore { position: relative !important; inset: auto !important; transform: none !important; margin: 8px auto 16px; }
+ #planetPanel:not([hidden]) { box-sizing: border-box; max-width: calc(100vw - 24px); overflow-x: hidden; }
+ #planetPanel #return { position: relative; bottom: auto; }
+ #worldTitle, #worldKicker, #final h2 { white-space: normal !important; overflow-wrap: anywhere; }
+ #lunarSecret .lunar-card { box-sizing: border-box; max-width: calc(100vw - 24px); }
+}
 </style>
 </head>
 <body>
@@ -31,10 +47,7 @@
       <p class="eyebrow">Una experiencia creada especialmente para usted.</p>
       <h1 id="cover-title">30 vueltas alrededor del Sol</h1>
       <div class="cover-orbit" aria-hidden="true"><span></span></div>
-      <div class="intro birthday-reading"><p>Treinta años, miles de momentos y todavía un universo entero por descubrir.</p><h2>Hola, cumpleañera</h2><p>Resulta que un domingo 8 de diciembre de 1996 comenzó una historia muy especial. Desde entonces, la Tierra ha dado 30 vueltas alrededor del Sol y, durante todo ese tiempo, usted ha vivido muchísimas experiencias, aventuras, aprendizajes y momentos que la han convertido en la persona que es hoy.</p>
-<p>Así que, para celebrar una ocasión tan especial, se me ocurrió hacerle algo un poquito diferente. Un pequeño recorrido por el universo, donde cada planeta guarda unas palabras especialmente pensadas para usted.</p>
-<p>Póngase cómoda, disfrute cada momento y no se me vaya a saltar ningún planeta, que por algo me tomé el tiempo de hacerlos, jajaja.</p>
-<p>Espero que disfrute mucho este pequeño viaje.</p></div>
+      <div class="intro birthday-reading"><p>Treinta años, miles de momentos y todavía una vida entera por descubrir.</p><h2>Hola, cumpleañera.</h2><p>Hace 30 años, un domingo 8 de diciembre de 1996, comenzó su historia.</p><p>Desde entonces, la Tierra ha dado 30 vueltas alrededor del Sol y, durante todo ese tiempo, usted ha vivido muchas experiencias, ha aprendido, ha disfrutado y ha compartido momentos que la han hecho feliz y que, poco a poco, la han convertido en la persona que es hoy.</p><p>Así que, para celebrar el final de una vuelta alrededor del Sol y el comienzo de una nueva, me tomé el tiempo de hacerle algo diferente. Esta vez quise diseñar y programar una pequeña galaxia personalizada, especialmente para usted.</p><p>Cada planeta guarda algo bonito por descubrir, así que disfrute del camino, de la experiencia y de cada pequeño detalle que encontrará durante el recorrido.</p><p>Espero que disfrute mucho este pequeño viaje.</p></div>
       <button id="explore" class="explore" type="button"><span>COMENZAR A EXPLORAR</span></button>
     </section>
     <nav id="orbitLabels" class="orbit-labels" aria-label="Mundos del universo"></nav>
@@ -65,11 +78,7 @@
       <article class="lunar-card">
         <button id="closeLunar" class="lunar-close" type="button" aria-label="Cerrar mensaje de la Luna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
         <h2>LA LUNA</h2>
-        <div class="lunar-copy birthday-reading"><h3>Una pequeña luz en su vida</h3><p>¿Pensó que me había olvidado de la Luna? Pues no, jajaja.</p>
-<p>Entre todas las experiencias que forman parte de sus 30 años, también existe una pequeña personita que ha llenado sus días de nuevas alegrías, ocurrencias y momentos especiales.</p>
-<p>Deseo que Diosito les permita compartir muchísimos años más, disfrutar de cada etapa y seguir creando recuerdos bonitos juntas.</p>
-<p>Que nunca les falten las sonrisas, los abrazos, la salud y las bendiciones en sus vidas.</p>
-<p>Y que usted, además de disfrutar de esa bonita etapa como mamá, también encuentre tiempo para disfrutar de sus propios sueños, sus metas y todas aquellas cosas que le hacen feliz.</p></div>
+        <div class="lunar-copy birthday-reading"><h3>Una pequeña luz en su vida</h3><p>La Luna siempre ha estado ahí, acompañándonos desde que tenemos memoria. Por cierto, cuando era niño pensaba que la Luna me seguía a dondequiera que iba, jajaja.</p><p>Y entre tantas experiencias que forman parte de sus 30 años, también existe una personita muy especial que ha llenado sus días de alegrías, enojos, aventuras y momentos únicos, y que le ha permitido descubrir toda esa bonita experiencia de ser mamá.</p><p>Su pequeña Ale.</p><p>Deseo que Dios siempre les permita compartir muchísimos años más, disfrutar de cada etapa de sus vidas y seguir creando recuerdos bonitos juntas.</p><p>Que nunca les falten las sonrisas, los abrazos, la felicidad, las locuras, los juegos y, sobre todo, muchísima salud y bendiciones.</p><p>Y espero que usted, además de disfrutar de Ale y de esa etapa tan bonita de ser mamá, también encuentre tiempo para usted misma, para disfrutar de la vida, cumplir sus sueños y alcanzar todas esas metas que todavía tiene pendientes.</p><p>Porque también merece disfrutar de todas esas cosas que la hacen feliz.</p><p class="silver-note">Que Diosito me las bendiga siempre a las dos. Y recuerde que, siempre que usted me lo permita, aquí estaré para apoyarle en lo que esté a mi alcance.</p></div>
       </article>
     </section>
 
@@ -80,10 +89,10 @@
       <div class="final-copy">
         <p class="final-date">8 de diciembre de 2026</p>
         <figure class="final-image"><img src="images/final-flores.webp" alt="Flores amarillas bajo una luz dorada en un paisaje cósmico" width="900" height="600" loading="lazy" decoding="async"></figure>
-<h2>Felices 30, Jennifer.</h2>
+<h2>Felices 30 años, Jennifer.</h2>
 <p>Que esta nueva vuelta alrededor del Sol sea una de las más bonitas de su vida.</p>
-<p class="dedication">Que Diosito me la bendiga siempre.</p>
-<button id="restart" class="vector-action" type="button">VOLVER A EXPLORAR EL UNIVERSO</button>
+<p class="dedication">Que Diosito me la bendiga hoy y siempre.</p>
+<button id="restart" class="vector-action" type="button">VOLVER A EXPLORAR NUESTRO UNIVERSO</button>
       </div>
     </section>
   </main>
