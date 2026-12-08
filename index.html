@@ -37,6 +37,15 @@
  #lunarSecret .lunar-card { box-sizing: border-box; max-width: calc(100vw - 24px); }
 }
 </style>
+<style>
+#cover .birthday-reading {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+#cover .birthday-reading::-webkit-scrollbar {
+    display: none;
+}
+</style>
 </head>
 <body>
   <main id="app" aria-label="30 vueltas alrededor del Sol">
@@ -47,7 +56,7 @@
       <p class="eyebrow">Una experiencia creada especialmente para usted.</p>
       <h1 id="cover-title">30 vueltas alrededor del Sol</h1>
       <div class="cover-orbit" aria-hidden="true"><span></span></div>
-      <div class="intro birthday-reading"><p>Treinta años, miles de momentos y todavía una vida entera por descubrir.</p><h2>Hola, cumpleañera.</h2><p>Hace 30 años, un domingo 8 de diciembre de 1996, comenzó su historia.</p><p>Desde entonces, la Tierra ha dado 30 vueltas alrededor del Sol y, durante todo ese tiempo, usted ha vivido muchas experiencias, ha aprendido, ha disfrutado y ha compartido momentos que la han hecho feliz y que, poco a poco, la han convertido en la persona que es hoy.</p><p>Así que, para celebrar el final de una vuelta alrededor del Sol y el comienzo de una nueva, me tomé el tiempo de hacerle algo diferente. Esta vez quise diseñar y programar una pequeña galaxia personalizada, especialmente para usted.</p><p>Cada planeta guarda algo bonito por descubrir, así que disfrute del camino, de la experiencia y de cada pequeño detalle que encontrará durante el recorrido.</p><p>Espero que disfrute mucho este pequeño viaje.</p></div>
+      <div class="intro birthday-reading"><h2>Hola, cumpleañera.</h2><p>Hace 30 años, un domingo 8 de diciembre de 1996, comenzó su historia.</p><p>Desde entonces, la Tierra ha dado 30 vueltas alrededor del Sol y, durante todo ese tiempo, usted ha vivido muchas experiencias, ha aprendido, ha disfrutado y ha compartido momentos que la han hecho feliz y que, poco a poco, la han convertido en la persona que es hoy.</p><p>Así que, para celebrar el final de una vuelta alrededor del Sol y el comienzo de una nueva, me tomé el tiempo de hacerle algo diferente. Esta vez quise diseñar y programar una pequeña galaxia personalizada, especialmente para usted.</p><p>Cada planeta guarda algo bonito por descubrir, así que disfrute del camino, de la experiencia y de cada pequeño detalle que encontrará durante el recorrido.</p><p>Espero que disfrute mucho este pequeño viaje.</p></div>
       <button id="explore" class="explore" type="button"><span>COMENZAR A EXPLORAR</span></button>
     </section>
     <nav id="orbitLabels" class="orbit-labels" aria-label="Mundos del universo"></nav>
@@ -89,8 +98,8 @@
       <div class="final-copy">
         <p class="final-date">8 de diciembre de 2026</p>
         <figure class="final-image"><img src="images/final-flores.webp" alt="Flores amarillas bajo una luz dorada en un paisaje cósmico" width="900" height="600" loading="lazy" decoding="async"></figure>
-<h2>Felices 30 años, Jennifer.</h2>
-<p>Que esta nueva vuelta alrededor del Sol sea una de las más bonitas de su vida.</p>
+<h2>¡Felices 30 años!</h2>
+<p>Treinta años, miles de momentos vividos y todavía toda una vida por descubrir.</p><p>Deseo de todo corazón que esta nueva vuelta alrededor del Sol sea una de las más bonitas de su vida.</p>
 <p class="dedication">Que Diosito me la bendiga hoy y siempre.</p>
 <button id="restart" class="vector-action" type="button">VOLVER A EXPLORAR NUESTRO UNIVERSO</button>
       </div>
